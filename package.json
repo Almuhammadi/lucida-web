@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/prepare-db.cjs && next build",
     "start": "node scripts/prepare-db.cjs && next start",
     "lint": "eslint",
     "db:migrate": "prisma migrate dev",
@@ -12,7 +12,7 @@
     "db:seed": "prisma db seed",
     "postinstall": "prisma generate",
     "start:only": "next start",
-    "build:hostinger": "node scripts/prepare-db.cjs && next build"
+    "build:next": "next build"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3",
