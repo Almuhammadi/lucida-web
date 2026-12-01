@@ -26,7 +26,7 @@ export default async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
   if (pathname.startsWith("/admin")) {
-    if (pathname === "/admin/login") return NextResponse.next();
+    if (pathname === "/admin/login" || pathname === "/admin/setup") return NextResponse.next();
     const token = req.cookies.get(ADMIN_COOKIE)?.value;
     if (!token || !(await verifySession(token))) {
       const url = req.nextUrl.clone();
