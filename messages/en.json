@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "title": "Lucida Travel Egypt | Private Limousine & Airport Transfers",
+    "description": "Book private limousine, airport and intercity transfers across Egypt with fixed prices, professional chauffeurs and 24/7 WhatsApp support."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "fleet": "Fleet",
+    "destinations": "Destinations",
+    "about": "About",
+    "contact": "Contact",
+    "book": "Book a Ride",
+    "language": "Language",
+    "currency": "Currency"
+  },
+  "common": {
+    "bookNow": "Book Now",
+    "bookTransfer": "Book Your Transfer",
+    "from": "From",
+    "passengers": "{count, plural, one {# passenger} other {# passengers}}",
+    "bags": "{count, plural, one {# bag} other {# bags}}",
+    "learnMore": "Learn more",
+    "callUs": "Call us",
+    "whatsapp": "WhatsApp",
+    "available247": "Available 24/7",
+    "yearsExperience": "Years of experience",
+    "requestRide": "Request a ride",
+    "back": "Back",
+    "next": "Continue",
+    "loading": "Loading…",
+    "faq": "Frequently asked questions"
+  },
+  "home": {
+    "eyebrow": "Luxury • Reliability • Comfort",
+    "title": "Redefining Transportation Across Egypt",
+    "subtitle": "Whether you're traveling for business, family, airport transfers, or special events, Lucida ensures every journey is smooth, safe, and memorable.",
+    "aboutEyebrow": "About Lucida",
+    "aboutTitle": "Luxury Transportation Services Across Egypt",
+    "aboutBody": "Lucida is a trusted provider of premium transportation services, connecting travelers to Egypt’s most popular destinations with comfort, safety, and reliability. Whether you need an airport transfer, business transportation, or a private intercity ride, our professional drivers and modern fleet ensure a seamless travel experience.",
+    "destinationsEyebrow": "Destinations",
+    "destinationsTitle": "Where would you like to go?",
+    "destinationCta": "Need a reliable transfer to {name}?",
+    "fleetEyebrow": "Our Fleet",
+    "fleetTitle": "A vehicle for every journey",
+    "tripsEyebrow": "Popular Transfers",
+    "tripsTitle": "Fixed prices, no surprises",
+    "servicesEyebrow": "Our Services",
+    "servicesTitle": "Premium Transportation Solutions for Every Journey",
+    "whyEyebrow": "Why Choose Lucida",
+    "whyTitle": "The Trusted Choice for Luxury Transportation in Egypt",
+    "howEyebrow": "How It Works",
+    "howTitle": "Your Journey Starts Here",
+    "ctaTitle": "High Comfort For Your Family",
+    "ctaBody": "Fixed prices, vetted chauffeurs and 24/7 support on WhatsApp. Book in under two minutes."
+  },
+  "why": {
+    "drivers": {
+      "title": "Professional & Experienced Drivers",
+      "text": "Skilled chauffeurs dedicated to providing safe, reliable, and professional transportation services."
+    },
+    "fleet": {
+      "title": "Premium Fleet Selection",
+      "text": "Modern, comfortable vehicles designed to meet a variety of travel needs and preferences."
+    },
+    "pricing": {
+      "title": "Transparent Pricing & Easy Booking",
+      "text": "Instant fare calculation, secure payments, and a simple booking process with no hidden fees."
+    },
+    "trusted": {
+      "title": "Trusted Since 2010",
+      "text": "Over 16 years of delivering dependable transportation services across Egypt."
+    }
+  },
+  "how": {
+    "route": {
+      "title": "Choose Route",
+      "text": "Select your pickup and destination."
+    },
+    "vehicle": {
+      "title": "Pick Your Vehicle",
+      "text": "Choose the right vehicle for your needs."
+    },
+    "offer": {
+      "title": "Get Offer",
+      "text": "View your fare before booking."
+    },
+    "travel": {
+      "title": "Confirm & Travel",
+      "text": "Complete your booking and enjoy the ride."
+    }
+  },
+  "services": {
+    "steps": [
+      "Enter Your Trip Details",
+      "Select Your Vehicle",
+      "View Your Fare",
+      "Confirm & Travel"
+    ],
+    "airport-transfer": {
+      "name": "Airport Transfers",
+      "short": "Enjoy seamless airport transportation with professional drivers, premium vehicles, and reliable service designed to make every arrival and departure stress-free.",
+      "bullets": [
+        "Airport pickups",
+        "Airport drop-offs",
+        "Flight schedule awareness",
+        "Professional chauffeurs",
+        "Comfortable vehicles",
+        "Transparent pricing"
+      ],
+      "title": "Airport Transfer Services",
+      "intro": "Travel with confidence using Lucida's premium airport transfer services. Whether you are arriving in Egypt or heading to the airport, we provide safe, comfortable, and reliable transportation tailored to your needs. Our professional drivers, modern vehicles, and seamless booking experience ensure every journey starts and ends stress-free.",
+      "aboutTitle": "About Airport Transfers",
+      "about": [
+        "Lucida provides premium airport transfer services designed to make travel easier for individuals, families, business travelers, and groups. Since 2010, we have been helping passengers reach their destinations safely and on time with dependable transportation solutions across Egypt.",
+        "Whether you need transportation from the airport to your hotel, a business meeting, a resort, or another city, our experienced drivers ensure a smooth and comfortable journey. With transparent pricing, flexible vehicle options, and secure online booking, Lucida delivers a transportation experience you can trust."
+      ],
+      "closing": "Experience reliable airport transportation with Lucida. Select your route, choose your vehicle, receive instant pricing, and enjoy a seamless travel experience from start to finish.",
+      "faq": [
+        {
+          "q": "Why choose Lucida for airport transfers?",
+          "a": "Lucida combines professional drivers, premium vehicles, punctual service, and transparent pricing to deliver a reliable airport transportation experience."
+        },
+        {
+          "q": "Are your airport transfers available for business travelers?",
+          "a": "Yes. Our airport transfer service is ideal for business travelers seeking comfortable, efficient, and professional transportation to and from airports across Egypt."
+        },
+        {
+          "q": "Can I choose the vehicle for my airport transfer?",
+          "a": "Yes. During the booking process, you can select the vehicle that best suits your passenger count and luggage requirements."
+        }
+      ]
+    },
+    "business-transfer": {
+      "name": "Business Transfers",
+      "short": "Professional transportation solutions tailored to executives, business travelers, and corporate teams who value punctuality, comfort, and reliability.",
+      "bullets": [
+        "Executive transportation",
+        "Corporate travel",
+        "Professional drivers",
+        "Punctual service",
+        "Luxury vehicles",
+        "Flexible scheduling"
+      ],
+      "title": "Business Transportation Services",
+      "intro": "Lucida provides reliable and professional business transportation services designed for executives, corporate teams, and business professionals. With experienced chauffeurs, premium vehicles, and punctual service, we ensure every business journey is efficient, comfortable, and stress-free.",
+      "aboutTitle": "About Business Transfers",
+      "about": [
+        "Business travel requires reliability, professionalism, and attention to detail. At Lucida, we understand the importance of arriving on time and traveling comfortably. Our business transportation services are tailored to support meetings, conferences, corporate events, airport transfers, and executive travel across Egypt.",
+        "Since 2010, Lucida has earned the trust of business travelers by delivering premium transportation solutions backed by experienced drivers, luxury vehicles, and exceptional customer service. Whether you need transportation for a single executive or an entire corporate team, we provide a seamless travel experience from start to finish."
+      ],
+      "closing": "Experience professional transportation designed for business success. Choose Lucida for reliable service, premium vehicles, and exceptional comfort on every journey.",
+      "faq": [
+        {
+          "q": "Who can use Lucida's business transportation services?",
+          "a": "Our business transportation services are ideal for executives, corporate teams, business travelers, conference attendees, and VIP guests requiring reliable and professional transportation."
+        },
+        {
+          "q": "Can I book transportation for multiple employees or guests?",
+          "a": "Yes. Lucida provides transportation solutions for individual professionals, corporate teams, and business events of various sizes."
+        },
+        {
+          "q": "Do you provide airport transfers for business travelers?",
+          "a": "Absolutely. We offer professional airport transfer services to ensure smooth transportation between airports, hotels, offices, and meeting locations."
+        }
+      ]
+    },
+    "family-transfer": {
+      "name": "Family Transfers",
+      "short": "Travel comfortably with your loved ones in spacious vehicles designed to accommodate families, groups, and luggage requirements.",
+      "bullets": [
+        "Spacious vehicles",
+        "Family-friendly travel",
+        "Luggage accommodation",
+        "Safe transportation",
+        "Long-distance journeys",
+        "Comfortable rides"
+      ],
+      "title": "Family Transportation Services",
+      "intro": "Travel together with confidence through Lucida's family transportation services. Whether you're heading to the airport, a resort, a family gathering, or exploring Egypt's top destinations, we provide comfortable vehicles, professional drivers, and a safe travel experience designed for families of all sizes.",
+      "aboutTitle": "Designed Around Your Family's Comfort",
+      "about": [
+        "Family travel should be enjoyable, convenient, and stress-free. At Lucida, we provide transportation solutions tailored to the needs of families, ensuring plenty of space for passengers and luggage while maintaining the highest standards of safety and comfort.",
+        "Since 2010, we have helped families travel comfortably across Egypt with reliable transportation services and experienced drivers. Whether you're planning a short transfer or a long-distance journey, Lucida is committed to making every trip smooth, safe, and enjoyable."
+      ],
+      "closing": "Whether you're planning a family vacation, airport transfer, or a journey across Egypt, Lucida provides the reliable transportation your family deserves. Book today and enjoy a comfortable travel experience from start to finish.",
+      "faq": [
+        {
+          "q": "What types of vehicles are available for family transfers?",
+          "a": "Lucida offers a range of spacious vehicles suitable for families, groups, and travelers with additional luggage requirements."
+        },
+        {
+          "q": "Can I book a family transfer for long-distance travel?",
+          "a": "Yes. Our family transportation services are available for both short and long-distance journeys across Egypt, ensuring comfort throughout the trip."
+        },
+        {
+          "q": "How do I choose the right vehicle for my family?",
+          "a": "During the booking process, you can select a vehicle based on the number of passengers and luggage requirements to ensure maximum comfort."
+        }
+      ]
+    },
+    "special-events": {
+      "name": "Special Events",
+      "short": "Premium transportation services for weddings, conferences, celebrations, VIP guests, and other special occasions that require exceptional service.",
+      "bullets": [
+        "Wedding transportation",
+        "Corporate events",
+        "VIP transportation",
+        "Group travel",
+        "Event coordination",
+        "Luxury travel experience"
+      ],
+      "title": "Special Events Transportation",
+      "intro": "Make every occasion unforgettable with Lucida's professional event transportation services. Whether you're planning a wedding, corporate event, conference, private celebration, or VIP gathering, our premium vehicles and experienced chauffeurs ensure your guests arrive safely, comfortably, and on time.",
+      "aboutTitle": "About Special Events Transportation",
+      "about": [
+        "Successful events require careful planning, and reliable transportation is an essential part of the experience. At Lucida, we provide professional transportation solutions tailored to weddings, conferences, corporate functions, social gatherings, and special occasions of all sizes.",
+        "Since 2010, our team has delivered premium transportation services for clients across Egypt, ensuring seamless travel arrangements, punctual service, and a first-class experience for guests, organizers, and VIP attendees alike. No matter the occasion, Lucida helps make every event run smoothly from beginning to end."
+      ],
+      "closing": "From weddings and corporate functions to private celebrations and VIP events, Lucida delivers professional transportation services designed to enhance every occasion. Contact us today and let us create the perfect transportation solution for your event.",
+      "faq": [
+        {
+          "q": "What types of events does Lucida provide transportation for?",
+          "a": "We provide transportation services for weddings, conferences, corporate events, private celebrations, VIP gatherings, and other special occasions across Egypt."
+        },
+        {
+          "q": "Can you accommodate large groups?",
+          "a": "Yes. Lucida offers transportation solutions for both small and large groups, with vehicle options designed to meet different event requirements."
+        },
+        {
+          "q": "How far in advance should I book event transportation?",
+          "a": "We recommend booking as early as possible to ensure vehicle availability and allow sufficient time for transportation planning."
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "About Lucida",
+    "missionTitle": "Our Mission",
+    "mission": "To provide exceptional transportation services that combine comfort, reliability, safety, and professionalism. We are committed to delivering seamless travel experiences through premium vehicles, experienced chauffeurs, transparent pricing, and customer-focused service.",
+    "missionPoints": [
+      "Reliable transportation",
+      "Exceed customer expectations",
+      "Maintain the highest service standards",
+      "Provide a seamless booking experience",
+      "Invest in professional drivers and premium vehicles",
+      "Build lasting customer relationships"
+    ],
+    "visionTitle": "Our Vision",
+    "vision": "To become Egypt's leading luxury transportation provider by setting new standards in service excellence, innovation, and customer satisfaction while connecting travelers to their destinations with confidence and comfort.",
+    "visionPoints": [
+      "Lead the transportation industry in Egypt",
+      "Expand premium transportation solutions",
+      "Embrace innovation and technology",
+      "Promote exceptional customer experiences",
+      "Build a trusted and recognized brand",
+      "Drive sustainable long-term growth"
+    ]
+  },
+  "faq": [
+    {
+      "q": "How is the trip fare calculated?",
+      "a": "The trip fare is calculated automatically based on your selected pickup and destination locations and vehicle type. The final price is displayed before you confirm your booking."
+    },
+    {
+      "q": "What payment methods do you accept?",
+      "a": "Lucida offers secure online payment with Egyptian and international bank cards. All transactions are processed through trusted payment gateways. Cash payment to the driver may also be available."
+    },
+    {
+      "q": "How do I choose the right vehicle for my trip?",
+      "a": "During the booking process, you can select a vehicle based on the number of passengers and luggage. Our fleet includes options suitable for individuals, families, business travelers, and groups."
+    },
+    {
+      "q": "How can I contact Lucida?",
+      "a": "You can contact us using the contact form, by phone, by WhatsApp or by email. We're here to help with booking requests, service inquiries, and any questions."
+    },
+    {
+      "q": "Can I book transportation for a future date?",
+      "a": "Yes. You can book in advance by selecting your preferred travel date and time when completing the booking form."
+    },
+    {
+      "q": "What is your cancellation policy?",
+      "a": "Cancellations received at least 24 hours before pickup are fully refunded. Cancellations within 24 hours of pickup are non-refundable."
+    }
+  ],
+  "contact": {
+    "title": "Contact Lucida",
+    "subtitle": "We're available 24/7 by phone, WhatsApp and email.",
+    "address": "Our address",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "formTitle": "Send us a message",
+    "name": "Your name",
+    "message": "Message",
+    "send": "Send message",
+    "sent": "Thank you! We'll get back to you shortly."
+  },
+  "booking": {
+    "title": "Book your private transfer",
+    "subtitle": "Safe. Comfortable. On time. Fixed prices. No hidden fees — anywhere across Egypt.",
+    "trust": [
+      "Fixed prices, no surprises",
+      "Professional, vetted drivers",
+      "24/7 support on WhatsApp"
+    ],
+    "stepTrip": "Trip",
+    "stepVehicle": "Vehicle",
+    "stepDetails": "Details",
+    "stepPayment": "Payment",
+    "pickup": "Pickup location",
+    "dropoff": "Drop-off location",
+    "selectPickup": "Select pickup",
+    "selectDropoff": "Select drop-off",
+    "swap": "Swap pickup and drop-off",
+    "date": "Pickup date",
+    "time": "Pickup time",
+    "chooseVehicle": "Choose your vehicle",
+    "noVehicles": "This route is currently unavailable online. Please contact us on WhatsApp for a quote.",
+    "passengersLabel": "Passengers",
+    "luggageLabel": "Luggage",
+    "flight": "Flight number",
+    "flightHint": "Example: MS985",
+    "hotel": "Hotel name or pickup address",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "notes": "Special requests",
+    "notesHint": "Child seat, extra luggage, meet & greet sign…",
+    "optional": "optional",
+    "summary": "Your trip",
+    "total": "Total",
+    "fixedPrice": "Fixed price for the selected route and vehicle",
+    "chargedIn": "You will be charged {amount} in Egyptian pounds.",
+    "payCard": "Pay online by card",
+    "payCash": "Pay the driver in cash",
+    "agree": "I agree to the terms and the refund & cancellation policy.",
+    "confirm": "Confirm booking",
+    "submitting": "Preparing your booking…",
+    "errors": {
+      "sameLocation": "Pickup and drop-off must be different.",
+      "routeNotFound": "This route is currently unavailable. Please contact us.",
+      "phoneLength": "Enter {min, plural, other {#}}–{max} digits.",
+      "required": "Please fill in this field.",
+      "capacity": "The selected vehicle allows up to {max}.",
+      "tooSoon": "Please book at least {hours} hours before pickup.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "getPrice": "See prices"
+  },
+  "confirmation": {
+    "title": "Booking received",
+    "paidTitle": "Booking confirmed",
+    "reference": "Booking reference",
+    "body": "We've sent the details to {email}. Our team will contact you on WhatsApp to confirm your driver.",
+    "pending": "Your payment is not complete yet.",
+    "payNow": "Complete payment",
+    "status": "Status"
+  },
+  "fleet": {
+    "title": "Our Fleet",
+    "subtitle": "Modern, comfortable vehicles for every group size."
+  },
+  "destinations": {
+    "title": "Destinations",
+    "subtitle": "Private transfers to and from Egypt's most popular places.",
+    "routesFrom": "Transfers from {name}",
+    "describe": "Private transfers to and from {name}."
+  },
+  "regions": {
+    "cairo": "Cairo",
+    "giza": "Giza",
+    "alexandria": "Alexandria",
+    "north_coast": "North Coast",
+    "red_sea": "Red Sea",
+    "sinai": "Sinai",
+    "luxor": "Luxor",
+    "aswan": "Aswan",
+    "upper_egypt": "Upper Egypt",
+    "western_desert": "Western Desert"
+  },
+  "footer": {
+    "about": "Since 2010, Lucida has been providing premium transportation services across Egypt, offering reliable rides, professional drivers, and a seamless booking experience for business and leisure travelers alike.",
+    "quickLinks": "Quick links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "legal": "Legal",
+    "rights": "All rights reserved."
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "refund": "Refund & Cancellation Policy",
+    "delivery": "Service Delivery Policy"
+  }
+}

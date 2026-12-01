@@ -1,0 +1,6 @@
+{
+  "_note": "Duplicate locations on the original site merged into one canonical location. Keys = legacy ids merged INTO the value's legacy id. Use for 301 redirects of old ?pickup=/?dropoff= links.",
+  "merge": { "83": 1, "29": 2, "85": 32, "84": 40, "12": 86, "34": 86 },
+  "rename": { "1": "Cairo Airport", "2": "Downtown Cairo", "32": "6th of October", "40": "Ain Sokhna", "86": "Giza Pyramids" },
+  "dropVehicles": [6, 7]
+}

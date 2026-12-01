@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "name": "Lucida Travel Egypt",
+    "short_name": "Lucida",
+    "tagline": "Luxury • Reliability • Comfort",
+    "founded_year": 2010,
+    "primary_color": "#d9b328",
+    "fonts_on_original": ["Manrope", "Lexend", "Roboto", "Roboto Slab"],
+    "logo_dark": "https://lucidatravelegypt.com/wp-content/uploads/2025/05/lucida-logo-e1782823522328.webp",
+    "logo_light": "https://lucidatravelegypt.com/wp-content/uploads/2025/05/lucida-logo-light_.webp"
+  },
+  "contact": {
+    "phone_display": "+20 103 889 9188",
+    "phone_e164": "+201038899188",
+    "whatsapp_e164": "+201038899188",
+    "email": "info@lucidatravelegypt.com",
+    "address_en": "Shajarat Al-Durr Street, Al Madinah Al Munawarah District, Luxor, Egypt",
+    "availability": "24/7",
+    "notes": "Footer also shows 'needhelp@company.com' and a typo 'ninfo@lucidatravelegypt.com' (theme leftovers). Social links in footer point to generic facebook.com / instagram.com / x.com / youtube.com / linkedin.com homepages (not real profiles)."
+  },
+  "commerce": {
+    "display_currency": "USD",
+    "checkout_currency": "EGP",
+    "price_note": "Route prices are stored in USD with 2 decimals; almost all equal an EGP round number / 55 (e.g. 254.55 USD = 14,000 EGP). The real master price is most likely EGP at a fixed rate of 55 EGP/USD.",
+    "payment_gateways": ["Paymob (cards, EGP)", "PayTabs (all methods / credit card)"],
+    "checkout_flow": "Custom booking form -> admin-ajax 'lucida_create_booking' -> creates WooCommerce order on hidden product 'Transfer Booking' (id 1958) -> redirect to /checkout/ -> Paymob/PayTabs",
+    "pricing_model": "Fixed price per (pickup, dropoff, vehicle). One-way only. No distance/time-based pricing, no return-trip discount, no extras pricing."
+  },
+  "booking_form_fields": [
+    {"name": "pickup", "type": "select(location)", "required": true},
+    {"name": "dropoff", "type": "select(location filtered by routes from pickup)", "required": true},
+    {"name": "vehicle", "type": "select(vehicles that have a price for this route)", "required": true},
+    {"name": "passengers", "type": "select 1..vehicle.passengers", "required": true},
+    {"name": "pickup_date", "type": "date", "required": true},
+    {"name": "pickup_time", "type": "select 00:00..23:30 every 30 min", "required": true},
+    {"name": "luggage", "type": "select 0..vehicle.luggage", "required": true},
+    {"name": "flight_number", "type": "text, e.g. MS985", "required": false},
+    {"name": "customer_name", "type": "text", "required": true},
+    {"name": "phone_country_code", "type": "select (110 countries with per-country digit rules)", "required": true},
+    {"name": "customer_phone", "type": "tel digits only, validated by country min/max", "required": true},
+    {"name": "customer_email", "type": "email", "required": true},
+    {"name": "special_requests", "type": "textarea (child seat, extra luggage, hotel name...)", "required": false}
+  ],
+  "booking_ux": [
+    "Swap pickup/dropoff button",
+    "Deep links: /book-your-transfer/?pickup=ID&dropoff=ID&vehicle=ID prefill the form",
+    "Live 'Estimated total' price updates instantly from route table embedded in page",
+    "Vehicle capacity chips (passengers / bags) after choosing a vehicle",
+    "Validation messages: 'Pickup and drop-off must be different', 'This route is currently unavailable. Please contact us.'",
+    "Side panel: 'Fixed prices, no surprises', 'Professional, vetted drivers', '24/7 support on WhatsApp'"
+  ],
+  "contact_form_fields": ["email", "phone", "message"],
+  "legacy_ride_booking_form": {
+    "url": "/ride-booking/",
+    "fields": ["full name", "phone", "pickup location (text)", "drop off location (text)", "passengers", "ride type", "pickup date", "pickup time"],
+    "ride_types": ["Luxury Van", "Luxury Sedan", "Executive Sedan", "Motor Coach", "Sports Utility Vehicle (SUV)", "Luxury MPV"],
+    "note": "Old theme (CityRide) form, no pricing. Superseded by /book-your-transfer/."
+  },
+  "plugins_detected": ["Elementor + Pro", "WooCommerce", "CityRide theme", "Custom 'Lucida Transfers' plugin", "Contact Form 7", "Yoast SEO", "Complianz (cookie consent, EU opt-in)", "Wordfence", "LiteSpeed Cache", "Jetpack", "Hostinger tools/Reach", "All-in-One WP Migration"],
+  "languages_on_original": ["en"]
+}
