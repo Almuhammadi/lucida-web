@@ -1,0 +1,103 @@
+[
+  {
+    "legacy_id": 8,
+    "name_en": "Business Mini Van (Mercedes V-Class)",
+    "tagline_en": "Premium business minivan",
+    "passengers": 6,
+    "luggage": 6,
+    "category": "business_van",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/hero.NWjvgE9i_1KmmB0.webp"
+  },
+  {
+    "legacy_id": 5,
+    "name_en": "Business Sedan (Mercedes E-Class)",
+    "tagline_en": "Premium business-class sedan",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "business_sedan",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/97fff2226311e92a2e423cd0cc4ff0c9.png"
+  },
+  {
+    "legacy_id": 137,
+    "name_en": "Business Sedan (Mercedes Maybach)",
+    "tagline_en": "Ultra-luxury chauffeur transfer",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "vip_sedan",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/images.jpeg"
+  },
+  {
+    "legacy_id": 136,
+    "name_en": "Business Sedan (Mercedes S-Class)",
+    "tagline_en": "Luxury executive sedan",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "vip_sedan",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/2026_mercedes-benz_s-class_sedan_amg-s-63-e-performance_fq_oem_1_1280.avif"
+  },
+  {
+    "legacy_id": 9,
+    "name_en": "Kia Carnival",
+    "tagline_en": "Comfortable family MPV",
+    "passengers": 6,
+    "luggage": 5,
+    "category": "mpv",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/kia-grand-carnival-78340.webp"
+  },
+  {
+    "legacy_id": 4,
+    "name_en": "MINI Coach (Coaster)",
+    "tagline_en": "Mini coach for larger groups",
+    "passengers": 20,
+    "luggage": 15,
+    "category": "coach",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/Coaster-06.png"
+  },
+  {
+    "legacy_id": 3,
+    "name_en": "MINI VAN (Hiace & H-1)",
+    "tagline_en": "Private minivan for families and groups",
+    "passengers": 7,
+    "luggage": 7,
+    "category": "van",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/142280_451797_HH1202-F.jpg"
+  },
+  {
+    "legacy_id": 1,
+    "name_en": "Standard Sedan",
+    "tagline_en": "Comfortable private sedan",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "sedan",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/front-left-side-47.jpg.avif"
+  },
+  {
+    "legacy_id": 2,
+    "name_en": "SUV",
+    "tagline_en": "Spacious SUV transfer",
+    "passengers": 4,
+    "luggage": 4,
+    "category": "suv",
+    "image_url": "https://lucidatravelegypt.com/wp-content/uploads/2026/07/l-1691928551.0776-64d8c7e712f3f.webp"
+  },
+  {
+    "legacy_id": 6,
+    "name_en": "Mercedes S-Class",
+    "tagline_en": "Private transfer vehicle",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "vip_sedan",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/MERCEDES-BENZ_S-CLASS_%28W223%29_China_%2818%29.jpg/1280px-MERCEDES-BENZ_S-CLASS_%28W223%29_China_%2818%29.jpg",
+    "note": "looks like a duplicate of id 136 with no routes - candidate to merge/remove"
+  },
+  {
+    "legacy_id": 7,
+    "name_en": "Mercedes Maybach",
+    "tagline_en": "Private transfer vehicle",
+    "passengers": 3,
+    "luggage": 2,
+    "category": "vip_sedan",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Mercedes-Benz_Vision_Maybach_6_Cabriolet_Concept.jpg",
+    "note": "looks like a duplicate of id 137 with no routes; image is a concept car - candidate to merge/remove"
+  }
+]

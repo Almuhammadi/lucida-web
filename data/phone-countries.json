@@ -1,0 +1,772 @@
+[
+  {
+    "dial_code": "+20",
+    "name_en": "Egypt",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 0
+  },
+  {
+    "dial_code": "+966",
+    "name_en": "Saudi Arabia",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 1
+  },
+  {
+    "dial_code": "+971",
+    "name_en": "United Arab Emirates",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 2
+  },
+  {
+    "dial_code": "+965",
+    "name_en": "Kuwait",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 3
+  },
+  {
+    "dial_code": "+974",
+    "name_en": "Qatar",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 4
+  },
+  {
+    "dial_code": "+973",
+    "name_en": "Bahrain",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 5
+  },
+  {
+    "dial_code": "+968",
+    "name_en": "Oman",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 6
+  },
+  {
+    "dial_code": "+962",
+    "name_en": "Jordan",
+    "min_digits": 8,
+    "max_digits": 9,
+    "sort_order": 7
+  },
+  {
+    "dial_code": "+961",
+    "name_en": "Lebanon",
+    "min_digits": 7,
+    "max_digits": 8,
+    "sort_order": 8
+  },
+  {
+    "dial_code": "+964",
+    "name_en": "Iraq",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 9
+  },
+  {
+    "dial_code": "+963",
+    "name_en": "Syria",
+    "min_digits": 8,
+    "max_digits": 9,
+    "sort_order": 10
+  },
+  {
+    "dial_code": "+970",
+    "name_en": "Palestine",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 11
+  },
+  {
+    "dial_code": "+967",
+    "name_en": "Yemen",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 12
+  },
+  {
+    "dial_code": "+249",
+    "name_en": "Sudan",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 13
+  },
+  {
+    "dial_code": "+218",
+    "name_en": "Libya",
+    "min_digits": 9,
+    "max_digits": 10,
+    "sort_order": 14
+  },
+  {
+    "dial_code": "+216",
+    "name_en": "Tunisia",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 15
+  },
+  {
+    "dial_code": "+213",
+    "name_en": "Algeria",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 16
+  },
+  {
+    "dial_code": "+212",
+    "name_en": "Morocco",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 17
+  },
+  {
+    "dial_code": "+222",
+    "name_en": "Mauritania",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 18
+  },
+  {
+    "dial_code": "+1",
+    "name_en": "United States / Canada",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 19
+  },
+  {
+    "dial_code": "+44",
+    "name_en": "United Kingdom",
+    "min_digits": 9,
+    "max_digits": 10,
+    "sort_order": 20
+  },
+  {
+    "dial_code": "+33",
+    "name_en": "France",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 21
+  },
+  {
+    "dial_code": "+49",
+    "name_en": "Germany",
+    "min_digits": 7,
+    "max_digits": 11,
+    "sort_order": 22
+  },
+  {
+    "dial_code": "+39",
+    "name_en": "Italy",
+    "min_digits": 6,
+    "max_digits": 11,
+    "sort_order": 23
+  },
+  {
+    "dial_code": "+34",
+    "name_en": "Spain",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 24
+  },
+  {
+    "dial_code": "+31",
+    "name_en": "Netherlands",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 25
+  },
+  {
+    "dial_code": "+32",
+    "name_en": "Belgium",
+    "min_digits": 8,
+    "max_digits": 9,
+    "sort_order": 26
+  },
+  {
+    "dial_code": "+41",
+    "name_en": "Switzerland",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 27
+  },
+  {
+    "dial_code": "+43",
+    "name_en": "Austria",
+    "min_digits": 7,
+    "max_digits": 13,
+    "sort_order": 28
+  },
+  {
+    "dial_code": "+46",
+    "name_en": "Sweden",
+    "min_digits": 7,
+    "max_digits": 10,
+    "sort_order": 29
+  },
+  {
+    "dial_code": "+47",
+    "name_en": "Norway",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 30
+  },
+  {
+    "dial_code": "+45",
+    "name_en": "Denmark",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 31
+  },
+  {
+    "dial_code": "+358",
+    "name_en": "Finland",
+    "min_digits": 7,
+    "max_digits": 10,
+    "sort_order": 32
+  },
+  {
+    "dial_code": "+353",
+    "name_en": "Ireland",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 33
+  },
+  {
+    "dial_code": "+351",
+    "name_en": "Portugal",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 34
+  },
+  {
+    "dial_code": "+30",
+    "name_en": "Greece",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 35
+  },
+  {
+    "dial_code": "+48",
+    "name_en": "Poland",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 36
+  },
+  {
+    "dial_code": "+420",
+    "name_en": "Czechia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 37
+  },
+  {
+    "dial_code": "+36",
+    "name_en": "Hungary",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 38
+  },
+  {
+    "dial_code": "+40",
+    "name_en": "Romania",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 39
+  },
+  {
+    "dial_code": "+359",
+    "name_en": "Bulgaria",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 40
+  },
+  {
+    "dial_code": "+385",
+    "name_en": "Croatia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 41
+  },
+  {
+    "dial_code": "+381",
+    "name_en": "Serbia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 42
+  },
+  {
+    "dial_code": "+386",
+    "name_en": "Slovenia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 43
+  },
+  {
+    "dial_code": "+421",
+    "name_en": "Slovakia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 44
+  },
+  {
+    "dial_code": "+380",
+    "name_en": "Ukraine",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 45
+  },
+  {
+    "dial_code": "+7",
+    "name_en": "Russia / Kazakhstan",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 46
+  },
+  {
+    "dial_code": "+90",
+    "name_en": "Türkiye",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 47
+  },
+  {
+    "dial_code": "+357",
+    "name_en": "Cyprus",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 48
+  },
+  {
+    "dial_code": "+972",
+    "name_en": "Israel",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 49
+  },
+  {
+    "dial_code": "+91",
+    "name_en": "India",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 50
+  },
+  {
+    "dial_code": "+92",
+    "name_en": "Pakistan",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 51
+  },
+  {
+    "dial_code": "+880",
+    "name_en": "Bangladesh",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 52
+  },
+  {
+    "dial_code": "+94",
+    "name_en": "Sri Lanka",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 53
+  },
+  {
+    "dial_code": "+977",
+    "name_en": "Nepal",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 54
+  },
+  {
+    "dial_code": "+93",
+    "name_en": "Afghanistan",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 55
+  },
+  {
+    "dial_code": "+98",
+    "name_en": "Iran",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 56
+  },
+  {
+    "dial_code": "+86",
+    "name_en": "China",
+    "min_digits": 11,
+    "max_digits": 11,
+    "sort_order": 57
+  },
+  {
+    "dial_code": "+81",
+    "name_en": "Japan",
+    "min_digits": 9,
+    "max_digits": 10,
+    "sort_order": 58
+  },
+  {
+    "dial_code": "+82",
+    "name_en": "South Korea",
+    "min_digits": 9,
+    "max_digits": 10,
+    "sort_order": 59
+  },
+  {
+    "dial_code": "+852",
+    "name_en": "Hong Kong",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 60
+  },
+  {
+    "dial_code": "+853",
+    "name_en": "Macau",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 61
+  },
+  {
+    "dial_code": "+886",
+    "name_en": "Taiwan",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 62
+  },
+  {
+    "dial_code": "+65",
+    "name_en": "Singapore",
+    "min_digits": 8,
+    "max_digits": 8,
+    "sort_order": 63
+  },
+  {
+    "dial_code": "+60",
+    "name_en": "Malaysia",
+    "min_digits": 8,
+    "max_digits": 10,
+    "sort_order": 64
+  },
+  {
+    "dial_code": "+62",
+    "name_en": "Indonesia",
+    "min_digits": 8,
+    "max_digits": 12,
+    "sort_order": 65
+  },
+  {
+    "dial_code": "+63",
+    "name_en": "Philippines",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 66
+  },
+  {
+    "dial_code": "+66",
+    "name_en": "Thailand",
+    "min_digits": 8,
+    "max_digits": 9,
+    "sort_order": 67
+  },
+  {
+    "dial_code": "+84",
+    "name_en": "Vietnam",
+    "min_digits": 9,
+    "max_digits": 10,
+    "sort_order": 68
+  },
+  {
+    "dial_code": "+95",
+    "name_en": "Myanmar",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 69
+  },
+  {
+    "dial_code": "+855",
+    "name_en": "Cambodia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 70
+  },
+  {
+    "dial_code": "+856",
+    "name_en": "Laos",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 71
+  },
+  {
+    "dial_code": "+673",
+    "name_en": "Brunei",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 72
+  },
+  {
+    "dial_code": "+61",
+    "name_en": "Australia",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 73
+  },
+  {
+    "dial_code": "+64",
+    "name_en": "New Zealand",
+    "min_digits": 8,
+    "max_digits": 10,
+    "sort_order": 74
+  },
+  {
+    "dial_code": "+27",
+    "name_en": "South Africa",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 75
+  },
+  {
+    "dial_code": "+234",
+    "name_en": "Nigeria",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 76
+  },
+  {
+    "dial_code": "+254",
+    "name_en": "Kenya",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 77
+  },
+  {
+    "dial_code": "+251",
+    "name_en": "Ethiopia",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 78
+  },
+  {
+    "dial_code": "+255",
+    "name_en": "Tanzania",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 79
+  },
+  {
+    "dial_code": "+256",
+    "name_en": "Uganda",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 80
+  },
+  {
+    "dial_code": "+233",
+    "name_en": "Ghana",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 81
+  },
+  {
+    "dial_code": "+221",
+    "name_en": "Senegal",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 82
+  },
+  {
+    "dial_code": "+225",
+    "name_en": "Côte d’Ivoire",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 83
+  },
+  {
+    "dial_code": "+237",
+    "name_en": "Cameroon",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 84
+  },
+  {
+    "dial_code": "+243",
+    "name_en": "DR Congo",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 85
+  },
+  {
+    "dial_code": "+52",
+    "name_en": "Mexico",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 86
+  },
+  {
+    "dial_code": "+55",
+    "name_en": "Brazil",
+    "min_digits": 10,
+    "max_digits": 11,
+    "sort_order": 87
+  },
+  {
+    "dial_code": "+54",
+    "name_en": "Argentina",
+    "min_digits": 10,
+    "max_digits": 11,
+    "sort_order": 88
+  },
+  {
+    "dial_code": "+56",
+    "name_en": "Chile",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 89
+  },
+  {
+    "dial_code": "+57",
+    "name_en": "Colombia",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 90
+  },
+  {
+    "dial_code": "+51",
+    "name_en": "Peru",
+    "min_digits": 9,
+    "max_digits": 9,
+    "sort_order": 91
+  },
+  {
+    "dial_code": "+58",
+    "name_en": "Venezuela",
+    "min_digits": 10,
+    "max_digits": 10,
+    "sort_order": 92
+  },
+  {
+    "dial_code": "+593",
+    "name_en": "Ecuador",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 93
+  },
+  {
+    "dial_code": "+598",
+    "name_en": "Uruguay",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 94
+  },
+  {
+    "dial_code": "+595",
+    "name_en": "Paraguay",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 95
+  },
+  {
+    "dial_code": "+591",
+    "name_en": "Bolivia",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 96
+  },
+  {
+    "dial_code": "+506",
+    "name_en": "Costa Rica",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 97
+  },
+  {
+    "dial_code": "+507",
+    "name_en": "Panama",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 98
+  },
+  {
+    "dial_code": "+502",
+    "name_en": "Guatemala",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 99
+  },
+  {
+    "dial_code": "+53",
+    "name_en": "Cuba",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 100
+  },
+  {
+    "dial_code": "+1-809",
+    "name_en": "Dominican Republic",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 101
+  },
+  {
+    "dial_code": "+1-876",
+    "name_en": "Jamaica",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 102
+  },
+  {
+    "dial_code": "+354",
+    "name_en": "Iceland",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 103
+  },
+  {
+    "dial_code": "+356",
+    "name_en": "Malta",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 104
+  },
+  {
+    "dial_code": "+352",
+    "name_en": "Luxembourg",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 105
+  },
+  {
+    "dial_code": "+377",
+    "name_en": "Monaco",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 106
+  },
+  {
+    "dial_code": "+376",
+    "name_en": "Andorra",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 107
+  },
+  {
+    "dial_code": "+423",
+    "name_en": "Liechtenstein",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 108
+  },
+  {
+    "dial_code": "+378",
+    "name_en": "San Marino",
+    "min_digits": 7,
+    "max_digits": 15,
+    "sort_order": 109
+  }
+]
