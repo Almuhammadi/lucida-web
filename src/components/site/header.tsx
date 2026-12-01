@@ -46,7 +46,7 @@ export function Header({ contact }: { contact: ContactSettings }) {
     >
       <div className="container-x flex h-20 items-center justify-between gap-6">
         <Link href="/" aria-label="Lucida Travel Egypt">
-          <Logo />
+          <Logo height={64} />
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex">

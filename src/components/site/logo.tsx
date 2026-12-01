@@ -1,8 +1,16 @@
-export function Logo({ className = "" }: { className?: string }) {
+import Image from "next/image";
+
+/** Brand logo. `onLight` swaps the white wordmark for a dark one so it stays readable on light backgrounds. */
+export function Logo({ className = "", onLight = false, height = 56 }: { className?: string; onLight?: boolean; height?: number }) {
+  const w = Math.round((height * 1361) / 839);
   return (
-    <span className={`inline-flex flex-col leading-none ${className}`} dir="ltr">
-      <span className="font-display text-2xl font-semibold tracking-[0.18em] text-gold-gradient">LUCIDA</span>
-      <span className="mt-1 text-[0.6rem] font-medium uppercase tracking-[0.42em] text-muted">Travel Egypt</span>
-    </span>
+    <Image
+      src={onLight ? "/brand/logo-full-onlight.png" : "/brand/logo-full.png"}
+      alt="Lucida Travel Services & Luxury Limo"
+      width={w}
+      height={height}
+      priority
+      className={className}
+    />
   );
 }

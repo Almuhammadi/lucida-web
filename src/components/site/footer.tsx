@@ -11,7 +11,7 @@ export async function Footer({ contact }: { contact: ContactSettings }) {
     <footer className="border-t border-line bg-ink-2">
       <div className="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Logo />
+          <Logo height={88} />
           <p className="mt-5 text-sm leading-7 text-muted">{t("footer.about")}</p>
         </div>
         <div>
