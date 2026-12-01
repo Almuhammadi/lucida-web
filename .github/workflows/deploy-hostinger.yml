@@ -1,0 +1,93 @@
+name: Deploy to Hostinger (staging)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: hostinger-deploy
+  cancel-in-progress: false
+
+env:
+  API: https://developers.hostinger.com/api/hosting/v1
+  HOSTINGER_USERNAME: ${{ vars.HOSTINGER_USERNAME || 'u167985353' }}
+  HOSTINGER_DOMAIN: ${{ vars.HOSTINGER_DOMAIN || 'festive-midnightblue-elk-25.hostingersite.com' }}
+  ARCHIVE: lucida-web.zip
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check token
+        env:
+          TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::Add the HOSTINGER_API_TOKEN repository secret (hPanel > Profile > API)."
+            exit 1
+          fi
+
+      - name: Build archive
+        run: git archive --format=zip -o "$ARCHIVE" HEAD && ls -l "$ARCHIVE"
+
+      - name: Upload archive
+        env:
+          TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          creds=$(curl -fsS -X POST "$API/files/upload-urls" \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            -d "{\"username\":\"$HOSTINGER_USERNAME\",\"domain\":\"$HOSTINGER_DOMAIN\"}")
+          url=$(jq -r .url <<<"$creds"); auth=$(jq -r .auth_key <<<"$creds"); rest=$(jq -r .rest_auth_key <<<"$creds")
+          echo "::add-mask::$auth"; echo "::add-mask::$rest"
+          size=$(stat -c%s "$ARCHIVE")
+          curl -fsS -o /dev/null -X POST "${url%/}/$ARCHIVE?override=true" \
+            -H "X-Auth: $auth" -H "X-Auth-Rest: $rest" -H "Tus-Resumable: 1.0.0" \
+            -H "Upload-Length: $size" -H "Upload-Offset: 0"
+          curl -fsS -o /dev/null -X PATCH "${url%/}/$ARCHIVE?override=true" \
+            -H "X-Auth: $auth" -H "X-Auth-Rest: $rest" -H "Tus-Resumable: 1.0.0" \
+            -H "Content-Type: application/offset+octet-stream" -H "Upload-Offset: 0" \
+            --data-binary "@$ARCHIVE"
+          echo "Uploaded $size bytes"
+
+      - name: Start build
+        env:
+          TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          base="$API/accounts/$HOSTINGER_USERNAME/websites/$HOSTINGER_DOMAIN/nodejs/builds"
+          settings=$(curl -fsS "$base/settings/from-archive?archive_path=$ARCHIVE" -H "Authorization: Bearer $TOKEN")
+          echo "Detected settings: $settings"
+          body=$(jq -c --arg a "$ARCHIVE" '. + {
+              node_version: (.node_version // 20),
+              app_type: (.app_type // "next"),
+              build_script: (.build_script // "build"),
+              source_type: "archive",
+              source_options: {archive_path: $a}
+            }' <<<"$settings")
+          build=$(curl -fsS -X POST "$base" -H "Authorization: Bearer $TOKEN" \
+            -H "Content-Type: application/json" -d "$body")
+          echo "Build: $build"
+          uuid=$(jq -r '.uuid // .data.uuid' <<<"$build")
+          echo "BUILD_UUID=$uuid" >> "$GITHUB_ENV"
+
+      - name: Wait for build
+        env:
+          TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          base="$API/accounts/$HOSTINGER_USERNAME/websites/$HOSTINGER_DOMAIN/nodejs/builds/$BUILD_UUID"
+          for i in $(seq 1 120); do
+            state=$(curl -fsS "$base" -H "Authorization: Bearer $TOKEN" | jq -r '.state // .data.state')
+            echo "[$i] $state"
+            case "$state" in
+              completed) echo "Deployed: https://$HOSTINGER_DOMAIN"; exit 0 ;;
+              failed) curl -fsS "$base/logs" -H "Authorization: Bearer $TOKEN" | tail -c 20000; exit 1 ;;
+            esac
+            sleep 10
+          done
+          echo "::error::Build did not finish in 20 minutes"; exit 1
