@@ -41,6 +41,14 @@ const slugify = (s: string) =>
   s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 async function main() {
+  // `--if-empty` (used on every production start) imports the catalog only into an empty database,
+  // so prices and names edited in the admin are never overwritten. The first admin is still ensured.
+  const ifEmpty = process.argv.includes("--if-empty");
+  if (ifEmpty && (await prisma.location.count()) > 0) {
+    await ensureAdmin();
+    console.log("Database already has data: catalog import skipped.");
+    return;
+  }
   const locations = read<LegacyLocation[]>("locations.json");
   const vehicles = read<LegacyVehicle[]>("vehicles.json");
   const routes = read<LegacyRoute[]>("routes.json");
@@ -190,7 +198,19 @@ async function main() {
     await prisma.setting.upsert({ where: { key }, update: {}, create: { key, value: value as object } });
   }
 
-  // First admin
+  await ensureAdmin();
+
+  const counts = {
+    locations: await prisma.location.count(),
+    vehicles: await prisma.vehicleClass.count(),
+    routes: await prisma.route.count(),
+    prices: await prisma.routePrice.count(),
+    countries: await prisma.phoneCountry.count(),
+  };
+  console.log("Seeded", counts);
+}
+
+async function ensureAdmin() {
   const email = process.env.SEED_ADMIN_EMAIL ?? "admin@lucidatravelegypt.com";
   const password = process.env.SEED_ADMIN_PASSWORD;
   if (password) {
@@ -202,15 +222,6 @@ async function main() {
   } else {
     console.warn("SEED_ADMIN_PASSWORD not set: no admin user created.");
   }
-
-  const counts = {
-    locations: await prisma.location.count(),
-    vehicles: await prisma.vehicleClass.count(),
-    routes: await prisma.route.count(),
-    prices: await prisma.routePrice.count(),
-    countries: await prisma.phoneCountry.count(),
-  };
-  console.log("Seeded", counts);
 }
 
 main()
