@@ -1,7 +1,6 @@
 import "server-only";
-import fs from "node:fs";
-import path from "node:path";
 import { db } from "./db";
+import { POLICIES_EN } from "@/content/policies-en";
 
 export const POLICY_SLUGS = ["privacy", "terms", "refund", "delivery"] as const;
 export type PolicySlug = (typeof POLICY_SLUGS)[number];
@@ -19,8 +18,7 @@ export async function getPolicy(slug: PolicySlug, locale: string) {
   const edited = row?.value as Record<string, string> | undefined;
   if (edited?.[locale]) return edited[locale];
   if (edited?.en) return edited.en;
-  const file = fs.readFileSync(path.join(process.cwd(), "data", "policies.en.md"), "utf8");
-  const sections = file.split(/^## /m).slice(1);
+  const sections = POLICIES_EN.split(/^## /m).slice(1);
   const section = sections.find((s) => s.startsWith(HEADINGS[slug]));
   return section ? section.slice(HEADINGS[slug].length).trim() : "";
 }
